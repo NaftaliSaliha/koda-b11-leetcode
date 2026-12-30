@@ -8,3 +8,4 @@
 ## Not for JavaScript
 1. [3895]. Count Digit Appearances
 2. [1]. Two Sum
+3. [242]. Valid Anagram
